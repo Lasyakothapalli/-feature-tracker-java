@@ -9,20 +9,24 @@ import java.io.IOException;
 
 public class FeatureTracker {
     public static void main(String[] args) {
-        listFeatures();
+       System.out.println("hii everyone");
+        System.out.println("this is Lasya");
+        System.out.println(" Lasya Kothapalli");
     }
 
-    public static void listFeatures() {
-        try (BufferedReader reader = new BufferedReader(new FileReader("features.txt"))) {
-            String line;
-            System.out.println("Feature List:");
-            while ((line = reader.readLine()) != null) {
-                System.out.println("- " + line);
-            }
-        } catch (IOException e) {
-            e.printStackTrace();
-        }
-    }
+//    public static void listFeatures() {
+//        try (BufferedReader reader = new BufferedReader(new FileReader("features.txt"))) {
+//            String line;
+//            System.out.println("Feature List:");
+//            while ((line = reader.readLine()) != null) {
+//                System.out.println("- " + line);
+//            }
+//        } catch (IOException e) {
+//            e.printStackTrace();
+//        }
+//    }
+
+
 }
 
 
