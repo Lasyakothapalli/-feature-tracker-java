@@ -12,6 +12,7 @@ public class FeatureTracker {
         try (FileWriter writer = new FileWriter("features.txt", true)) {
             writer.write(feature + "\n");
             System.out.println("Feature added: " + feature);
+            System.out.println("hii girlss ");
         } catch (IOException e) {
             e.printStackTrace();
         }
